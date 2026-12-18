@@ -1,0 +1,10 @@
+* text=auto
+*.csv text eol=lf
+*.json text eol=lf
+*.geojson text eol=lf
+*.gz binary
+*.npz binary
+*.nc binary
+parameters/agri/*.txt binary
+parameters/rttov/*.txt binary
+parameters/rttov/*.dat binary

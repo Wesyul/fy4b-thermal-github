@@ -1,0 +1,12 @@
+{
+  "workflow": "paper_raw",
+  "cases": [
+    "gyirong_2024", "gyirong_2025", "gyirong_2026",
+    "gorkha_2024", "gorkha_2025", "gorkha_2026"
+  ],
+  "data_dir": "../local",
+  "startup": "raw",
+  "frame_policy": "paper",
+  "pressure": ["../data/era5/{case}.pressure.nc"],
+  "land": ["../data/era5/{case}.land.nc"]
+}

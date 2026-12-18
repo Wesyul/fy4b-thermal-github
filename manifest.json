@@ -1,0 +1,154 @@
+{
+  "data/aster/ASTER_to_AGRI_C13_weights.csv": {
+    "bytes": 431,
+    "sha256": "e826868bdfbdce2479e391171f2289514cfd44529479fe4c6854a56b9749e9dc"
+  },
+  "data/era5/gorkha_2024.land.nc": {
+    "bytes": 28395,
+    "sha256": "8365f1d69157eb04d33a02b124150e98dda3f529ce2552c68553b19f106de7a4"
+  },
+  "data/era5/gorkha_2024.pressure.nc": {
+    "bytes": 183954,
+    "sha256": "99c31611cb3bdf3e4ffe55d1814e7306f159153fd258ba7172f1c668d9f03533"
+  },
+  "data/era5/gorkha_2025.land.nc": {
+    "bytes": 28395,
+    "sha256": "a9b4136628c73e405b79dceca906f17ec6b132195377600e01e4dd820a45e248"
+  },
+  "data/era5/gorkha_2025.pressure.nc": {
+    "bytes": 183954,
+    "sha256": "5bf15ba92dd8a429fafc9e4d1fe182a7ae046033e6fed02c052fab44da7d283c"
+  },
+  "data/era5/gorkha_2026.land.nc": {
+    "bytes": 28491,
+    "sha256": "3f3b0d3b160c9921ba0b84c15df63b594b09f2433ed6f6a280e567828d715def"
+  },
+  "data/era5/gorkha_2026.pressure.nc": {
+    "bytes": 208951,
+    "sha256": "07d453e9e1c963ee5f114f59b487fcf11a7fea7484aae4795135dafd307261ea"
+  },
+  "data/era5/gyirong_2024.land.nc": {
+    "bytes": 29138,
+    "sha256": "91f39409fccfb43862a7961e41a2d235dc381c451c28c2f3daaa4da58810631d"
+  },
+  "data/era5/gyirong_2024.pressure.nc": {
+    "bytes": 183176,
+    "sha256": "76faca90252f66f0cc1ea2cef36dc831c0233f3c78dae09e930ee3520dbc2e7d"
+  },
+  "data/era5/gyirong_2025.land.nc": {
+    "bytes": 29138,
+    "sha256": "13b1591428f56d9fc71d71b44a1e3f97ee40e2cc027fa5200fd6b2b928791fbe"
+  },
+  "data/era5/gyirong_2025.pressure.nc": {
+    "bytes": 183176,
+    "sha256": "8746d2f95db852f7036f366e9cf61aa5d51bbc3980e931ffd3732025bad2ea7e"
+  },
+  "data/era5/gyirong_2026.land.nc": {
+    "bytes": 29330,
+    "sha256": "15075082f91812ede0d9fb49a7673f197c8e68b124d26828b442c791003a3f94"
+  },
+  "data/era5/gyirong_2026.pressure.nc": {
+    "bytes": 196812,
+    "sha256": "cdc3b1ade4a0ddf593862313f4b3c085ab0dc321eced1f30d3e5ef5d962080ca"
+  },
+  "data/geometry/footprints.geojson": {
+    "bytes": 41027,
+    "sha256": "fb3debb5079a441a3626e24cb3f70dbfd641e76eeeba70fd5ef3ecd07a9d539c"
+  },
+  "data/geometry/gorkha.csv": {
+    "bytes": 179,
+    "sha256": "19c8187f1267edda09058966d65700fc5f75d82c571291e2c285b83b209e2982"
+  },
+  "data/geometry/gyirong.csv": {
+    "bytes": 179,
+    "sha256": "8a916c25e819671aa1115b0661e926b77d803f7cc93ff575dbef1cc60a7e1306"
+  },
+  "data/geometry/pixels.csv": {
+    "bytes": 324,
+    "sha256": "534f821f352a9fd7b53b847a3d4e8fcce06f926646cacdc4080dfc5674d5c493"
+  },
+  "data/paper/acquisitions.csv.gz": {
+    "bytes": 20362,
+    "sha256": "e35c078f55103222b4d8daa253c9b1d78ca4d5f43998dd75c1532b721040efa6"
+  },
+  "data/paper/cases.json": {
+    "bytes": 3708,
+    "sha256": "cf3f5784d2e822fc4146ded8b269ba309ca9bad18901beb3ad7a259814dcd458"
+  },
+  "tests/reference/durations.csv": {
+    "bytes": 11594,
+    "sha256": "bb7c0d9045a8b0f93f9aad51106657f9c876511c818a1a90b8470402ca2155af"
+  },
+  "tests/reference/fig2.csv": {
+    "bytes": 1079,
+    "sha256": "a0f7f34be5a092809d5d890a0fc97fae1b6d70ad2506aca0176794ae53b7fe6b"
+  },
+  "tests/reference/fig3.csv": {
+    "bytes": 1599,
+    "sha256": "15e93409cbfa7fee27c19846d8e21fdc9e2bd4d9195397f3625b7e373d3e4871"
+  },
+  "tests/reference/gorkha_2024.csv.gz": {
+    "bytes": 89039,
+    "sha256": "4643eaf19282240e5b721515d8a85ab9e7f8fd0f271b819a239bcd6b486474bb"
+  },
+  "tests/reference/gorkha_2025.csv.gz": {
+    "bytes": 89226,
+    "sha256": "1594665fff545ae5e89ec17dd6e4e3e2699568fad2c731016a84688a06b81a08"
+  },
+  "tests/reference/gorkha_2026.csv.gz": {
+    "bytes": 89457,
+    "sha256": "b4f46a4a8ae37b4ac5f6f94c9120136c14f067c8a47350c25c0f129b39a2bc7d"
+  },
+  "tests/reference/gyirong_2024.csv.gz": {
+    "bytes": 89705,
+    "sha256": "a7d366630ba253cf41f9766ab6066b881a625b2eaed6809d115837573b25e1ef"
+  },
+  "tests/reference/gyirong_2025.csv.gz": {
+    "bytes": 89792,
+    "sha256": "bbce49245264cfebc86a2f153d06ac3293d123708387eb82aed910d232788c91"
+  },
+  "tests/reference/gyirong_2026.csv.gz": {
+    "bytes": 89879,
+    "sha256": "1901c22a09fc2902202112acc58f5a030c5bb7abcdb46ebce1cc27ae8a2808a2"
+  },
+  "analyses/fig2_era5land/amney_2016.npz": {
+    "bytes": 314908,
+    "sha256": "dc8dc8f4fea06098c3276d0eb0dc2a4c63adf9c6de98d5801de08a162c84a677"
+  },
+  "analyses/fig2_era5land/events.csv": {
+    "bytes": 562,
+    "sha256": "508583c6ac005f7be09d34f8492388b9d88aa109f3ec38ac9ff2bdbd3f2eca6e"
+  },
+  "analyses/fig2_era5land/flat_creek_2013.npz": {
+    "bytes": 432362,
+    "sha256": "edde450b2316dd42965f55747271e8df2c77f9a1aed73c6541df9a12f11b17ff"
+  },
+  "analyses/fig2_era5land/gorkha_2026.npz": {
+    "bytes": 325090,
+    "sha256": "91edf90e2d82be57c8610c0e990049e92b54c91bafbe20eb71bdbe265179aba7"
+  },
+  "analyses/fig2_era5land/gyirong_2026.npz": {
+    "bytes": 331924,
+    "sha256": "5f394463f98ad504a349fe957c0d563b189a0bc62a5ddd633f5f9281d59e5424"
+  },
+  "analyses/fig2_era5land/sedongpu_2017.npz": {
+    "bytes": 485582,
+    "sha256": "cc69b6eea37ca92e0896e5beaa903c049d9516ca88d25899953498651aff57a8"
+  },
+  "analyses/fig3_resampling/overpasses.csv": {
+    "bytes": 10423,
+    "sha256": "da8e69d6ca16b8b155ef9c259121cd09a3870061d68e249128e816e8ce05df20"
+  },
+  "models/gorkha.json": {
+    "bytes": 1887,
+    "sha256": "819c527ef17b588214470cbadee9444f1566f391d627d0d47a04ae88f61c8510"
+  },
+  "models/gyirong.json": {
+    "bytes": 3180,
+    "sha256": "31fa7d55ee832919c2a29d81446077d3534f7eaae9200603115c8054047d241c"
+  },
+  "parameters/sha256.json": {
+    "bytes": 540,
+    "sha256": "375497eb1711574687373e7faf269673f6c91b29c5b2aa9757b92b30323b284c"
+  }
+}

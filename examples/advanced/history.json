@@ -1,0 +1,21 @@
+{
+  "site": "gyirong",
+  "timezone": "Asia/Kathmandu",
+  "start_utc": "2026-08-10T18:15:00+00:00",
+  "geometry": "../../data/geometry/gyirong.csv",
+  "inputs": "../../outputs/paper_raw/gyirong_2026/inputs.csv.gz",
+  "emissivity": {
+    "source": "ASTER GED v3",
+    "pixel_id": "FY4B_R0646_C0919",
+    "value": 0.96642882
+  },
+  "lut": "../../parameters/agri/agri_c13_c14_luts.npz",
+  "end_utc": "2026-08-25T18:15:00+00:00",
+  "training": {
+    "mode": "history",
+    "files": [
+      "../../outputs/paper_raw/gyirong_2024/inputs.csv.gz",
+      "../../outputs/paper_raw/gyirong_2025/inputs.csv.gz"
+    ]
+  }
+}

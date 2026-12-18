@@ -1,0 +1,14 @@
+{
+  "workflow": "region",
+  "data_dir": "../local",
+  "pixels": "../local/pixels.csv",
+  "bbox": [85.0, 28.0, 86.0, 29.0],
+  "timezone": "Asia/Kathmandu",
+  "start": "2026-08-11",
+  "end": "2026-08-26",
+  "calibration": {
+    "mode": "auto",
+    "start": "2025-08-11",
+    "end": "2025-08-26"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "site": "gorkha",
+  "timezone": "Asia/Kathmandu",
+  "start_utc": "2026-10-02T18:15:00+00:00",
+  "geometry": "../../data/geometry/gorkha.csv",
+  "inputs": "../../outputs/paper_raw/gorkha_2026/inputs.csv.gz",
+  "emissivity": {
+    "source": "ASTER GED v3",
+    "pixel_id": "FY4B_R0641_C0907",
+    "value": 0.9599054
+  },
+  "lut": "../../parameters/agri/agri_c13_c14_luts.npz",
+  "end_utc": "2026-10-10T18:15:00+00:00",
+  "training": {
+    "mode": "prefix",
+    "start_utc": "2026-09-25T18:15:00+00:00"
+  }
+}

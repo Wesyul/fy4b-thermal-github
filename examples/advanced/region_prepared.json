@@ -1,0 +1,15 @@
+{
+  "workflow": "region",
+  "pixels": "../../data/geometry/pixels.csv",
+  "bbox": [85, 28, 86, 29],
+  "timezone": "Asia/Kathmandu",
+  "start": "2026-08-11",
+  "end": "2026-08-26",
+  "inputs": "../../outputs/paper_raw/gyirong_2026/inputs.csv.gz",
+  "calibration": {
+    "mode": "auto",
+    "start": "2024-08-11",
+    "end": "2025-08-26",
+    "files": ["../../outputs/paper_raw/gyirong_2024/inputs.csv.gz", "../../outputs/paper_raw/gyirong_2025/inputs.csv.gz"]
+  }
+}

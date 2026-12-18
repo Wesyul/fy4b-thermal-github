@@ -1,0 +1,34 @@
+{
+  "site": "gyirong",
+  "timezone": "Asia/Kathmandu",
+  "start_utc": "2026-08-17T18:15:00+00:00",
+  "geometry": "../../data/geometry/gyirong.csv",
+  "inputs": "../../outputs/raw/inputs.csv.gz",
+  "emissivity": {
+    "source": "ASTER GED v3",
+    "pixel_id": "FY4B_R0646_C0919",
+    "aster": "../../local/ASTER/gyirong.h5",
+    "footprints": "../../data/geometry/footprints.geojson",
+    "weights": "../../data/aster/ASTER_to_AGRI_C13_weights.csv"
+  },
+  "lut": "../../parameters/agri/agri_c13_c14_luts.npz",
+  "end_utc": "2026-08-25T18:15:00+00:00",
+  "training": {
+    "mode": "prefix"
+  },
+  "products": {
+    "FDI": "../../local/FY4B/FDI",
+    "CLM": "../../local/FY4B/CLM",
+    "CTP": "../../local/FY4B/CTP",
+    "CFR": "../../local/FY4B/CFR",
+    "CTT": "../../local/FY4B/CTT",
+    "CLP": "../../local/FY4B/CLP"
+  },
+  "pressure": [
+    "../../local/ERA5/pressure.nc"
+  ],
+  "land": [
+    "../../local/ERA5_Land/land.nc"
+  ],
+  "prepare_from_utc": "2026-08-10T18:15:00+00:00"
+}
